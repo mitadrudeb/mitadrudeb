@@ -12,7 +12,7 @@ I'm open to full-time data analytics and Generative AI roles in India, and I can
 
 - [AI Company Brochure Generator](https://github.com/mitadrudeb/ai-company-brochure-generator): give it a company website and it writes a brochure. It runs with the OpenAI API or with open models through Ollama and Hugging Face, and it flags names and numbers that don't appear on the site. [Live demo](https://ai-company-brochure-generator.onrender.com) with sample brochures (the first visit can take about a minute to load).
 - [Meeting Minutes Generator](https://github.com/mitadrudeb/meeting-minutes-generator): turns meeting audio into minutes with Whisper and Llama 3.2, using 4-bit quantization so it runs on a free Colab GPU. [Live demo](https://mitadrudeb-meeting-minutes-generator.hf.space) with a sample result and its mistakes listed.
-- [Airline Customer Support Assistant](https://github.com/mitadrudeb/airline-support-assistant) (in progress): a chatbot that answers from mock flight data through tool calling, with text, image and voice input.
+- [Airline Customer Support Assistant](https://github.com/mitadrudeb/airline-support-assistant): a chatbot for a made-up airline that answers from mock flight data through tool calling, with text, image and voice input and a Gradio app. In my tests, OpenAI passed 15 of 15 runs and a small open-source model passed 5 of 15.
 - [AI Website Summarizer](https://github.com/mitadrudeb/ai-website-summarizer) and [AI Image Captioner](https://github.com/mitadrudeb/ai-image-captioner): two smaller apps built on open models (Llama 3.2 1B and BLIP). The captioner has a [live demo](https://mitadrudeb-ai-image-captioner.hf.space).
 
 ## Data analysis projects
